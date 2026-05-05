@@ -200,9 +200,10 @@ export default function Reader({ text, onChangeText, translationLanguage, visibl
 
   return (
     <div className="h-full flex relative">
-      <div 
+      <div
         ref={scrollContainerRef}
-        className={`flex-1 overflow-auto p-4 md:p-8 lg:p-12 transition-all duration-300 ${selectedParagraph !== null ? 'pb-[65vh] md:pb-12 md:mr-80 lg:mr-96' : 'pb-12'}`}
+        className={`flex-1 overflow-auto p-4 md:p-8 lg:p-12 transition-all duration-300 ${selectedParagraph !== null ? 'pb-[50vh] md:pb-12 md:mr-80 lg:mr-96' : 'pb-12'}`}
+        style={{ overscrollBehavior: 'contain' }}
       >
         <div className="max-w-3xl mx-auto h-full flex flex-col">
           {/* Controls */}

@@ -32,7 +32,7 @@ export default function DetailPane({ analysis, visibleLevels, onClose, onSaveIte
             animate={{ y: 0, opacity: 1 }}
             exit={{ y: 50, opacity: 0 }}
             transition={{ type: "spring", damping: 25, stiffness: 200 }}
-            className="fixed bottom-0 left-0 right-0 h-[60vh] rounded-t-3xl border-t shadow-[0_-20px_40px_rgba(0,0,0,0.08)] md:absolute md:top-0 md:bottom-0 md:left-auto md:h-full md:w-80 lg:w-96 bg-[#fdfbf7] md:border-l border-[#e8dfc8] md:shadow-2xl md:rounded-none md:border-t-0 flex flex-col z-50 md:z-10"
+            className="fixed bottom-0 left-0 right-0 h-[45vh] rounded-t-3xl border-t shadow-[0_-20px_40px_rgba(0,0,0,0.08)] md:absolute md:top-0 md:bottom-0 md:left-auto md:h-full md:w-80 lg:w-96 bg-[#fdfbf7] md:border-l border-[#e8dfc8] md:shadow-2xl md:rounded-none md:border-t-0 flex flex-col z-50 md:z-10"
           >
             {/* Mobile Drag Indicator */}
             <div className="w-full flex justify-center pt-3 pb-1 md:hidden bg-[#f6ebd1]/30">

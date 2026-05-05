@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npm cache *)",
+      "Bash(npm run *)",
+      "Bash(python3 *)",
+      "Bash(awk '{printf \"%.2f MB - %s\\\\n\", $1/1024/1024, substr\\($0, index\\($0,$2\\)\\)}')",
+      "Bash(node *)",
+      "Bash(npm list *)",
+      "Bash(npm search *)",
+      "Bash(npm uninstall *)",
+      "Bash(git init *)",
+      "Bash(git add *)"
+    ]
+  }
+}
